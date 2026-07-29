@@ -1,3 +1,3 @@
 # test-public
 
-git.linecorp.com
+wiki.linecorp.com
