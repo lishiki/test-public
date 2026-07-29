@@ -1,3 +1,3 @@
 # test-public
 
-wiki.linecorp.com
+x.wiki.linecorp.com
